@@ -3,218 +3,210 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mridula | Resume</title>
+<title>Mridula Resume</title>
 
 <style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: 'Segoe UI', sans-serif;
-    }
 
-    body {
-        background: #f5f7fa;
-        color: #333;
-    }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
 
-    .container {
-        max-width: 1000px;
-        margin: auto;
-        padding: 20px;
-    }
+body{
+    background:#f4f4f4;
+    padding:20px;
+    color:#333;
+}
 
-    .header {
-        text-align: center;
-        padding: 30px;
-        background: linear-gradient(135deg, #6a11cb, #2575fc);
-        color: white;
-        border-radius: 12px;
-    }
+.resume{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
 
-    .header h1 {
-        font-size: 2.5rem;
-    }
+h1{
+    color:#1e3a5f;
+    margin-bottom:5px;
+}
 
-    .header p {
-        margin-top: 8px;
-        font-size: 1rem;
-    }
+h2{
+    margin-top:25px;
+    margin-bottom:10px;
+    color:#1e3a5f;
+    border-bottom:2px solid #1e3a5f;
+    padding-bottom:5px;
+}
 
-    .grid {
-        display: grid;
-        grid-template-columns: 1fr 2fr;
-        gap: 20px;
-        margin-top: 20px;
-    }
+p, li{
+    line-height:1.7;
+    font-size:15px;
+}
 
-    .card {
-        background: white;
-        padding: 20px;
-        border-radius: 12px;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    }
+ul{
+    margin-left:20px;
+}
 
-    h2 {
-        margin-bottom: 10px;
-        color: #2575fc;
-    }
+.contact{
+    margin-bottom:20px;
+}
 
-    ul {
-        list-style: none;
-    }
+.education-item{
+    margin-bottom:15px;
+}
 
-    ul li {
-        margin-bottom: 6px;
-        padding-left: 10px;
-        position: relative;
-    }
-
-    ul li::before {
-        content: "•";
-        color: #2575fc;
-        position: absolute;
-        left: 0;
-    }
-
-    .tag {
-        display: inline-block;
-        background: #eef3ff;
-        padding: 6px 10px;
-        margin: 4px;
-        border-radius: 8px;
-        font-size: 0.9rem;
-    }
-
-    .footer {
-        text-align: center;
-        margin-top: 20px;
-        font-size: 0.9rem;
-        color: gray;
-    }
-
-    @media(max-width: 768px) {
-        .grid {
-            grid-template-columns: 1fr;
-        }
-    }
 </style>
-
 </head>
 
 <body>
 
-<div class="container">
+<div class="resume">
 
-    <div class="header">
-        <h1>Mridula K</h1>
-        <p>📞 8248350043 | ✉️ kannanmridula2@gmail.com</p>
-        <p>Pallathur, Sivagangai, Tamil Nadu</p>
+    <h1>Mridula.K</h1>
+
+    <div class="contact">
+        <p><strong>Email:</strong> kannanmridula2@gmail.com</p>
+        <p><strong>Location:</strong> Pallathur, Sivagangai, Tamil Nadu, 630107</p>
+        <p><strong>Qualification:</strong> B.Sc (Pursuing)</p>
     </div>
 
-    <div class="grid">
+    <h2>Summary</h2>
 
-        <!-- LEFT SIDE -->
-        <div>
+    <p>
+        Motivated and enthusiastic student seeking an internship opportunity to apply programming skills and gain exposure 
+        to industry best practices. Eager to translate classroom knowledge into real-world applications while contributing to 
+        innovative projects. Possesses strong communication skills, a collaborative mindset, and a willingness to learn, with 
+        the ability to bring fresh perspectives and a dedicated work ethic to a team environment.
+    </p>
 
-            <div class="card">
-                <h2>Skills</h2>
-                <div class="tag">Project Management</div>
-                <div class="tag">Teamwork</div>
-                <div class="tag">Problem Solving</div>
-                <div class="tag">Multitasking</div>
-                <div class="tag">Confidence</div>
-            </div>
+    <h2>Education</h2>
 
-            <div class="card">
-                <h2>Technical</h2>
-                <div class="tag">C</div>
-                <div class="tag">C++</div>
-                <div class="tag">Python</div>
-                <div class="tag">Java</div>
-                <div class="tag">HTML</div>
-                <div class="tag">IoT</div>
-                <div class="tag">Arduino</div>
-            </div>
-
-            <div class="card">
-                <h2>Languages</h2>
-                <p>Tamil, English</p>
-            </div>
-
-            <div class="card">
-                <h2>Personal Info</h2>
-                <ul>
-                    <li>Father: P.K. Kannan</li>
-                    <li>DOB: 12-12-2006</li>
-                    <li>Nationality: Indian</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <!-- RIGHT SIDE -->
-        <div>
-
-            <div class="card">
-                <h2>Summary</h2>
-                <p>
-                    Motivated student seeking internship opportunities to apply programming skills 
-                    and gain real-world experience. Strong communication, teamwork, and willingness 
-                    to learn with a fresh and innovative mindset.
-                </p>
-            </div>
-
-            <div class="card">
-                <h2>Education</h2>
-                <ul>
-                    <li><strong>B.Sc Computer Science</strong> (CGPA: 7.4) – Pursuing</li>
-                    <li>HSC – 75% (2024)</li>
-                    <li>SSLC – 70% (2022)</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h2>Certifications</h2>
-                <ul>
-                    <li>Oracle APEX OCI AI Foundations</li>
-                    <li>Oracle APEX OCI Foundations</li>
-                    <li>Advanced Python & Embedded Systems</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h2>Projects</h2>
-                <ul>
-                    <li>IoT-based Embedded Systems using Arduino</li>
-                    <li>Microcontroller-based real-time applications</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h2>Extra Activity</h2>
-                <p>
-                    Industrial visit at Winways Infomatics Pvt. Ltd., Madurai – 
-                    learned real-time IT workflows and development processes.
-                </p>
-            </div>
-
-            <div class="card">
-                <h2>Declaration</h2>
-                <p>
-                    I hereby declare that the above details are true to the best of my knowledge.
-                </p>
-            </div>
-
-        </div>
-
+    <div class="education-item">
+        <p><strong>Dr. Umayal Ramanathan College For Women, Karaikud, Alagappa University</strong></p>
+        <p>B.Sc - Computer Science, CGPA: 7.4 CGPA (Pursuing)</p>
+        <p>Karaikudi, Tamil Nadu</p>
     </div>
 
-    <div class="footer">
-        © 2026 Mridula K
+    <div class="education-item">
+        <p><strong>Chidambaram Chettiar Girls Hr.sec School</strong></p>
+        <p>HSC, 75%</p>
+        <p>Mar 2024</p>
+        <p>Kottaiyur, Tamil Nadu</p>
     </div>
+
+    <div class="education-item">
+        <p><strong>Chidambaram Chettiar Girls Hr.sec School</strong></p>
+        <p>SSLC, 70%</p>
+        <p>Mar 2022</p>
+        <p>Kottaiyur, Tamil Nadu</p>
+    </div>
+
+    <h2>Skills</h2>
+
+    <ul>
+
+        <li>
+            Demonstrated strong organizational skills by planning study schedules and tracking assignment deadlines to consistently submit all academic coursework on time.
+        </li>
+
+        <li>
+            Applied analytical problem-solving skills to break down complex subjects and resolve doubts through self-study and peer discussions during semester preparation.
+        </li>
+
+        <li>
+            Proven to be a quick learner by independently mastering C, C++, Java, HTML, and Excel within short timeframes for academic assignments and lab work.
+        </li>
+
+        <li>
+            Exhibited excellent time management and multitasking by effectively balancing preparation for multiple subjects, lab records, and internal assessments each semester.
+        </li>
+
+        <li>
+            Collaborated effectively with classmates during group assignments and study sessions by sharing notes, clarifying concepts, and contributing to collective academic goals.
+        </li>
+
+    </ul>
+
+    <h2>Certifications</h2>
+
+    <ul>
+
+        <li>
+            Experienced in developing Embedded Systems integrated with Internet of Things (IoT) technologies for real-time applications.
+        </li>
+
+        <li>
+            Completed certification in Oracle APEX OCI AI Foundations from AndroIT Technologies, with knowledge of cloud-based AI services and deployment.
+        </li>
+
+        <li>
+            Certified in Oracle APEX OCI Foundations from AndroIT Technologies, demonstrating understanding of Oracle Cloud Infrastructure fundamentals.
+        </li>
+
+        <li>
+            Proficient in programming languages including C, C++, Python, Java, and HTML, with hands-on experience in problem-solving and application development.
+        </li>
+
+        <li>
+            Currently pursuing advanced training in Python (Advanced), Embedded Systems, and computer programming languages through a diploma program.
+        </li>
+
+        <li>
+            Pursuing typewriting in Short-hand (English) to enhance documentation and communication efficiency.
+        </li>
+
+    </ul>
+
+    <h2>Projects / Technical Experience</h2>
+
+    <ul>
+
+        <li>
+            Developed Embedded Systems integrated with IoT for real-time applications, including microcontroller-based implementations using Arduino.
+        </li>
+
+        <li>
+            Skilled in Arduino Uno programming, with practical experience in microcontroller-based system design and implementation.
+        </li>
+
+    </ul>
+
+    <h2>Areas of Interest</h2>
+
+    <ul>
+        <li>Data Structures</li>
+        <li>C and C++</li>
+        <li>Python</li>
+        <li>HTML</li>
+    </ul>
+
+    <h2>Languages</h2>
+
+    <ul>
+        <li>Tamil</li>
+        <li>English</li>
+    </ul>
+
+    <h2>Extra Curricular</h2>
+
+    <p>
+        Undergone Industrial Visit at Winways Infomatics Pvt. Ltd., Madurai, acquiring practical insights into software
+        development processes and IT industry workflows.
+    </p>
+
+    <h2>Personal Information</h2>
+
+    <ul>
+        <li><strong>Date of Birth:</strong> 12-12-2006</li>
+        <li><strong>Gender:</strong> Female</li>
+        <li><strong>Nationality:</strong> Indian</li>
+    </ul>
 
 </div>
 
 </body>
-</html>
+</html>     
