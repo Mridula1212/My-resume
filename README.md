@@ -1,0 +1,1 @@
+-studied what an ai agent is and how it works
